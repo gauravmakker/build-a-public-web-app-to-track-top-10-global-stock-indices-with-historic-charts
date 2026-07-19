@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.env
+*.sqlite
+*.sqlite-*
+.cache/
+.DS_Store
+npm-debug.log*
